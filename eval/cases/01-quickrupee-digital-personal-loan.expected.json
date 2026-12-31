@@ -1,0 +1,73 @@
+{
+  "id": "01-quickrupee-digital-personal-loan",
+  "terms": {
+    "lenderName": "Vistara Credit Pvt Ltd (via QuickRupee app)",
+    "productType": "PERSONAL_LOAN",
+    "digitalLending": true,
+    "principal": 200000,
+    "statedRatePercent": 15,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 24,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 18.1,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 5,
+    "foreclosureGstExtra": true,
+    "foreclosureLockInMonths": 6,
+    "penaltyClause": "",
+    "penalInterestCapitalised": true,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Processing fee",
+        "category": "PROCESSING_FEE",
+        "amount": 0,
+        "percentOfPrincipal": 3,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": true,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Loan Protection Plan",
+        "category": "INSURANCE",
+        "amount": 9500,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_FINANCED",
+        "gstExtra": false,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Cheque/NACH bounce charge",
+        "category": "LATE_PAYMENT",
+        "amount": 750,
+        "percentOfPrincipal": 0,
+        "timing": "CONTINGENT",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 10157.95,
+    "netDisbursed": 192920,
+    "totalPaid": 243790.87,
+    "trueAprPercent": 23.56,
+    "effectiveAnnualPercent": 26.28,
+    "extraCost": 18134.96
+  },
+  "expectedFindings": [
+    "APR_UNDERSTATED",
+    "CHARGE_OUTSIDE_KFS",
+    "COOLING_OFF_MISSING",
+    "PENAL_INTEREST",
+    "INSURANCE_FINANCED"
+  ]
+}

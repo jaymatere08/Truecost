@@ -1,0 +1,14 @@
+UNNATI FINSERV LTD.
+PERSONAL LOAN TOP-UP - KEY FACTS STATEMENT
+
+Customer: Mrs. Meena Raghavan    Customer ID: UF00912877
+Email: meena.r@example.com
+
+Loan amount: Rs. 3,00,000
+Tenure: 36 months
+Rate of interest: 13.00% p.a. (fixed, reducing balance)
+Equated Monthly Instalment (EMI): Rs. 10,350
+Processing fee: Nil (festive offer)
+Annual Percentage Rate: 13.00%
+Penal charges: Rs. 600 per instance of EMI default. Penal charges are not added to the interest rate.
+Foreclosure: not permitted during the first 12 months; 3% + GST thereafter.

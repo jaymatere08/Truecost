@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TrueCost AI: what your loan really costs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="space" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<nav class="nav wrap">
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true">₹</span>TrueCost<b>AI</b></a>
+    <div class="nav-links">
+        <a href="#how">How it works</a>
+        <a href="#audit">Audit a document</a>
+    </div>
+</nav>
+
+<header class="hero wrap" id="top">
+    <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> RBI KFS · Digital Lending · Fair Practices</p>
+        <h1>The advertised rate is <span class="strike">12%</span>.<br><span class="grad">Find out what you really pay.</span></h1>
+        <p class="lede">Upload a loan agreement, Key Facts Statement or credit card terms. TrueCost finds every hidden
+            charge, recomputes the true APR, and checks the terms against RBI rules.</p>
+        <div class="hero-cta">
+            <a class="btn primary" href="#audit">Audit my document</a>
+            <button class="btn ghost" id="demo-btn" type="button">See a live demo</button>
+        </div>
+        <ul class="trust">
+            <li><b>Exact maths</b> APR by IRR, in Java</li>
+            <li><b>Cited rules</b> every finding names its circular</li>
+            <li><b>Private</b> PAN, Aadhaar &amp; names masked first</li>
+        </ul>
+    </div>
+
+    <div class="scene" id="scene" aria-hidden="true">
+        <div class="stage">
+            <div class="doc doc-back"></div>
+            <div class="doc doc-mid"></div>
+            <div class="doc doc-front">
+                <div class="doc-head"><span></span><span></span></div>
+                <div class="doc-title">KEY FACT STATEMENT</div>
+                <div class="doc-row"><i>Interest rate</i><b>12.00%</b></div>
+                <div class="doc-row"><i>Processing fee</i><b>2% + GST</b></div>
+                <div class="doc-row hidden-fee"><i>Loan protection plan</i><b>₹9,500</b></div>
+                <div class="doc-row"><i>Tenure</i><b>24 months</b></div>
+                <div class="doc-line"></div><div class="doc-line short"></div><div class="doc-line"></div>
+                <div class="scan"></div>
+            </div>
+            <div class="coin"><div class="coin-face front">₹</div><div class="coin-face back">₹</div><div class="coin-edge"></div></div>
+            <div class="badge-float b1"><small>Advertised</small>12.00%</div>
+            <div class="badge-float b2"><small>True APR</small>21.84%</div>
+            <div class="ring"></div>
+        </div>
+    </div>
+</header>
+
+<section class="how wrap" id="how">
+    <div class="step tilt"><span class="num">01</span><h3>Read &amp; mask</h3><p>PDFs, scans and photos are read. Personal details are removed before the AI sees anything.</p></div>
+    <div class="step tilt"><span class="num">02</span><h3>Extract every charge</h3><p>Claude turns the fine print into exact fields: fees, insurance, penalties, lock-ins.</p></div>
+    <div class="step tilt"><span class="num">03</span><h3>Recompute the cost</h3><p>Java computes the true APR from your real cash flows, and where every extra rupee goes.</p></div>
+    <div class="step tilt"><span class="num">04</span><h3>Check RBI rules</h3><p>KFS, cooling-off, penal charges, foreclosure: each issue cites the circular it breaks.</p></div>
+</section>
+
+<main class="wrap">
+    <section id="audit" class="upload-panel glass tilt-soft">
+        <div class="upload-copy">
+            <h2>Audit a document</h2>
+            <p>PDF, photo (PNG/JPEG/WebP) or text. Up to 20 MB.</p>
+        </div>
+        <form id="upload-form">
+            <label class="drop" id="drop">
+                <input type="file" id="file" name="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.txt" required>
+                <span class="drop-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 18v-6"/><path d="m9 15 3-3 3 3"/></svg>
+                </span>
+                <strong id="file-name">Drop your loan document here</strong>
+                <span>or click to choose a file</span>
+            </label>
+            <button type="submit" class="btn primary big" id="audit-btn">Reveal the true cost <span aria-hidden="true">→</span></button>
+        </form>
+        <p class="privacy">Names, PAN, Aadhaar, phone, email and account numbers are masked on this server before anything is sent to the AI model.</p>
+        <p id="status" class="status" role="alert" hidden></p>
+    </section>
+
+    <section id="loading" class="loading glass" hidden aria-live="polite">
+        <div class="scan-scene" aria-hidden="true">
+            <div class="scan-doc"><div class="l"></div><div class="l"></div><div class="l s"></div><div class="l"></div><div class="l s"></div><div class="laser"></div></div>
+        </div>
+        <ol class="steps" id="steps">
+            <li>Reading the document</li>
+            <li>Masking personal details</li>
+            <li>Extracting every fee and charge</li>
+            <li>Computing the true APR</li>
+            <li>Checking RBI rules</li>
+        </ol>
+    </section>
+
+    <section id="report" hidden>
+        <div class="verdict glass">
+            <div class="verdict-text">
+                <p class="eyebrow" id="lender-line"></p>
+                <h2 id="headline"></h2>
+                <p id="explanation" class="explanation"></p>
+            </div>
+            <div class="bars3d" id="bars3d" aria-label="Advertised rate compared with true APR">
+                <div class="bar3d adv"><div class="cube"><i class="f"></i><i class="s"></i><i class="t"></i></div><span class="val" id="bar-adv"></span><span class="lab">Advertised</span></div>
+                <div class="bar3d tru"><div class="cube"><i class="f"></i><i class="s"></i><i class="t"></i></div><span class="val" id="bar-apr"></span><span class="lab">True APR</span></div>
+            </div>
+        </div>
+
+        <div class="kpis">
+            <div class="kpi glass tilt"><span>Advertised rate</span><strong id="k-rate" data-kind="pct"></strong></div>
+            <div class="kpi glass tilt hot"><span>True APR</span><strong id="k-apr" data-kind="pct"></strong></div>
+            <div class="kpi glass tilt"><span id="k-total-label">Total you repay</span><strong id="k-total"></strong></div>
+            <div class="kpi glass tilt hot"><span id="k-extra-label">Extra over advertised</span><strong id="k-extra" data-kind="inr"></strong></div>
+        </div>
+
+        <div class="composition glass" id="composition">
+            <div class="comp-head"><h3>Where your money goes</h3><span id="comp-total"></span></div>
+            <div class="comp-bar" id="comp-bar"></div>
+            <div class="comp-legend" id="comp-legend"></div>
+        </div>
+
+        <div class="grid">
+            <div class="glass panel">
+                <h3>Hidden cost, item by item</h3>
+                <ul id="items" class="items"></ul>
+                <ul id="notes" class="notes"></ul>
+            </div>
+            <div class="glass panel">
+                <h3>RBI checks <span class="count" id="finding-count"></span></h3>
+                <ul id="findings" class="findings"></ul>
+            </div>
+        </div>
+
+        <details class="glass panel terms-panel">
+            <summary><h3>What we extracted from the document</h3></summary>
+            <dl id="terms" class="terms"></dl>
+        </details>
+
+        <div class="glass chat">
+            <div class="chat-head">
+                <div class="bot-orb" aria-hidden="true"></div>
+                <div><h3>Ask about this loan</h3><p>Answers are calculated, not guessed. Every number comes from the cost engine.</p></div>
+            </div>
+            <div class="suggestions">
+                <button type="button" data-q="What if I close the loan after 1 year?">Close after 1 year?</button>
+                <button type="button" data-q="What if I refuse the insurance?">Without the insurance?</button>
+                <button type="button" data-q="What does RBI say about the cooling-off period?">Cooling-off rules</button>
+                <button type="button" data-q="How much interest do I pay in the first 6 months?">First 6 months</button>
+            </div>
+            <div id="messages" class="messages"></div>
+            <form id="chat-form">
+                <input id="chat-input" autocomplete="off" maxlength="2000" placeholder="e.g. What if I prepay ₹50,000 after 6 months?">
+                <button type="submit" class="btn primary" aria-label="Send">Ask</button>
+            </form>
+        </div>
+
+        <p id="disclaimer" class="disclaimer"></p>
+        <p id="warnings" class="warnings"></p>
+    </section>
+</main>
+
+<footer class="wrap foot">TrueCost AI · facts, not financial advice · RBI rule texts are summaries; check the circulars on rbi.org.in</footer>
+<script src="app.js"></script>
+</body>
+</html>

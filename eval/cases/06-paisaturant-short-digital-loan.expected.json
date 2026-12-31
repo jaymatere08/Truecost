@@ -1,0 +1,62 @@
+{
+  "id": "06-paisaturant-short-digital-loan",
+  "terms": {
+    "lenderName": "Meridian Fincap Ltd (via PaisaTurant app)",
+    "productType": "PERSONAL_LOAN",
+    "digitalLending": true,
+    "principal": 15000,
+    "statedRatePercent": 26,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 3,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 31,
+    "kfsPresent": true,
+    "coolingOffPresent": true,
+    "coolingOffDays": 1,
+    "foreclosureChargePercent": 0,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 0,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Platform fee",
+        "category": "PLATFORM_OR_CONVENIENCE_FEE",
+        "amount": 600,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": true,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Convenience fee",
+        "category": "PLATFORM_OR_CONVENIENCE_FEE",
+        "amount": 49,
+        "percentOfPrincipal": 0,
+        "timing": "MONTHLY",
+        "gstExtra": false,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 5218.21,
+    "netDisbursed": 14292,
+    "totalPaid": 15801.64,
+    "trueAprPercent": 62.33,
+    "effectiveAnnualPercent": 83.6,
+    "extraCost": 855
+  },
+  "expectedFindings": [
+    "APR_UNDERSTATED",
+    "CHARGE_OUTSIDE_KFS",
+    "COOLING_OFF_TOO_SHORT",
+    "LSP_FEE_ON_BORROWER"
+  ]
+}

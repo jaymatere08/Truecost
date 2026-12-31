@@ -1,0 +1,59 @@
+{
+  "id": "09-kaveri-personal-loan-with-insurance",
+  "terms": {
+    "lenderName": "Kaveri Capital Ltd",
+    "productType": "PERSONAL_LOAN",
+    "digitalLending": false,
+    "principal": 300000,
+    "statedRatePercent": 14,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 24,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 20.5,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 4,
+    "foreclosureGstExtra": true,
+    "foreclosureLockInMonths": 12,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Processing fee",
+        "category": "PROCESSING_FEE",
+        "amount": 0,
+        "percentOfPrincipal": 2,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": true,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Group credit life insurance premium",
+        "category": "INSURANCE",
+        "amount": 12000,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_FINANCED",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 14980.02,
+    "netDisbursed": 292920,
+    "totalPaid": 359520.47,
+    "trueAprPercent": 20.5,
+    "effectiveAnnualPercent": 22.54,
+    "extraCost": 20907.71
+  },
+  "expectedFindings": [
+    "INSURANCE_FINANCED"
+  ]
+}

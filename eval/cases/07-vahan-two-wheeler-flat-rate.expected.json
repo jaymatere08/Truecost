@@ -1,0 +1,49 @@
+{
+  "id": "07-vahan-two-wheeler-flat-rate",
+  "terms": {
+    "lenderName": "Vahan Auto Finance Ltd",
+    "productType": "VEHICLE_LOAN",
+    "digitalLending": false,
+    "principal": 90000,
+    "statedRatePercent": 9.5,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "FLAT",
+    "rateType": "FIXED",
+    "tenureMonths": 24,
+    "statedEmi": 4462.5,
+    "statedAprPresent": false,
+    "statedAprPercent": 0,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 0,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 6,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Documentation charges",
+        "category": "DOCUMENTATION",
+        "amount": 1500,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": true,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 4462.5,
+    "netDisbursed": 88230,
+    "totalPaid": 107100,
+    "trueAprPercent": 19.35,
+    "effectiveAnnualPercent": 21.16,
+    "extraCost": 9694.7
+  },
+  "expectedFindings": [
+    "APR_NOT_STATED"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "10-dhanlaxmi-durable-loan-annual-fee",
+  "terms": {
+    "lenderName": "Dhanlaxmi Retail Finance Ltd",
+    "productType": "CONSUMER_DURABLE_LOAN",
+    "digitalLending": false,
+    "principal": 60000,
+    "statedRatePercent": 16,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 12,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 16,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 0,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 0,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Processing fee (incl. GST)",
+        "category": "PROCESSING_FEE",
+        "amount": 999,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "EMI card annual fee (incl. GST)",
+        "category": "ANNUAL_FEE",
+        "amount": 530,
+        "percentOfPrincipal": 0,
+        "timing": "ANNUAL",
+        "gstExtra": false,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 5443.85,
+    "netDisbursed": 59001,
+    "totalPaid": 65856.22,
+    "trueAprPercent": 20.95,
+    "effectiveAnnualPercent": 23.08,
+    "extraCost": 1529
+  },
+  "expectedFindings": [
+    "APR_UNDERSTATED",
+    "CHARGE_OUTSIDE_KFS"
+  ]
+}

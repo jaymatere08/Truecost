@@ -1,0 +1,26 @@
+QUICKRUPEE - INSTANT PERSONAL LOAN
+Lender: Vistara Credit Pvt Ltd (NBFC), sourced through the QuickRupee mobile app (Lending Service Provider)
+
+Borrower Name: Mr. Aniket Rao Deshmukh
+PAN: BQXPD4471K    Mobile: +91 98201 55437    Email: aniket.d@example.in
+Loan Account No: QR-PL-2026-0098812
+Disbursal to A/c No. 501004412398 (IFSC SBIN0004521)
+
+KEY FACT STATEMENT
+1. Loan amount sanctioned: Rs. 2,00,000
+2. Tenure: 24 months
+3. Rate of interest: 15% per annum, fixed, reducing balance
+4. Processing fee: 3% of loan amount + GST, deducted from the disbursal amount
+5. Annual Percentage Rate (APR): 18.10%
+6. Bounce charges: Rs. 750 per instance
+7. Repayment: 24 monthly instalments by NACH
+
+TERMS AND CONDITIONS (extract)
+12.3 Loan Protection Plan. A Loan Protection Plan with a premium of Rs. 9,500 is arranged for the Borrower and the
+premium is added to the loan amount, to be repaid along with the EMIs.
+14.1 Foreclosure. The Borrower may foreclose the loan after 6 months from disbursal on payment of the principal
+outstanding and a foreclosure charge of 5% of the principal outstanding plus applicable GST.
+15.2 Default. In case of delay in payment of any EMI, penal interest at the rate of 3% per month shall be added to the
+applicable rate of interest on the overdue amount and compounded monthly until payment.
+
+By tapping "I Agree" the Borrower accepts the above terms.

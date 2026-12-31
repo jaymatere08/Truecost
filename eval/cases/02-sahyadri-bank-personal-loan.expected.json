@@ -1,0 +1,57 @@
+{
+  "id": "02-sahyadri-bank-personal-loan",
+  "terms": {
+    "lenderName": "Sahyadri Co-operative Bank",
+    "productType": "PERSONAL_LOAN",
+    "digitalLending": false,
+    "principal": 500000,
+    "statedRatePercent": 11.25,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 36,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 11.6,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 2,
+    "foreclosureGstExtra": true,
+    "foreclosureLockInMonths": 12,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Processing fee (inclusive of GST)",
+        "category": "PROCESSING_FEE",
+        "amount": 2500,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Penal charge per missed EMI",
+        "category": "LATE_PAYMENT",
+        "amount": 500,
+        "percentOfPrincipal": 0,
+        "timing": "CONTINGENT",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 16428.62,
+    "netDisbursed": 497500,
+    "totalPaid": 591430.23,
+    "trueAprPercent": 11.6,
+    "effectiveAnnualPercent": 12.23,
+    "extraCost": 2500
+  },
+  "expectedFindings": []
+}

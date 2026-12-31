@@ -1,0 +1,39 @@
+{
+  "id": "08-unnati-topup-emi-mismatch",
+  "terms": {
+    "lenderName": "Unnati Finserv Ltd",
+    "productType": "PERSONAL_LOAN",
+    "digitalLending": false,
+    "principal": 300000,
+    "statedRatePercent": 13,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 36,
+    "statedEmi": 10350,
+    "statedAprPresent": true,
+    "statedAprPercent": 13,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 3,
+    "foreclosureGstExtra": true,
+    "foreclosureLockInMonths": 12,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": []
+  },
+  "expected": {
+    "emi": 10350,
+    "netDisbursed": 300000,
+    "totalPaid": 372600,
+    "trueAprPercent": 14.66,
+    "effectiveAnnualPercent": 15.69,
+    "extraCost": 8705.32
+  },
+  "expectedFindings": [
+    "APR_UNDERSTATED",
+    "EMI_MISMATCH"
+  ]
+}

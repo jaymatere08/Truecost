@@ -1,0 +1,50 @@
+{
+  "id": "04-shopkart-no-cost-emi",
+  "terms": {
+    "lenderName": "Arjun Consumer Finance Ltd (ShopKart No Cost EMI)",
+    "productType": "CONSUMER_DURABLE_LOAN",
+    "digitalLending": false,
+    "principal": 45000,
+    "statedRatePercent": 0,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 9,
+    "statedEmi": 0,
+    "statedAprPresent": false,
+    "statedAprPercent": 0,
+    "kfsPresent": false,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 0,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 0,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": true,
+    "charges": [
+      {
+        "name": "Processing fee",
+        "category": "PROCESSING_FEE",
+        "amount": 1999,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_PAID",
+        "gstExtra": true,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 5000,
+    "netDisbursed": 45000,
+    "totalPaid": 47358.82,
+    "trueAprPercent": 13.09,
+    "effectiveAnnualPercent": 13.9,
+    "extraCost": 2358.82
+  },
+  "expectedFindings": [
+    "KFS_MISSING",
+    "ZERO_COST_NOT_ZERO"
+  ]
+}

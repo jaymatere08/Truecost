@@ -1,0 +1,66 @@
+{
+  "id": "05-nova-platinum-credit-card",
+  "terms": {
+    "lenderName": "Nova Bank",
+    "productType": "CREDIT_CARD",
+    "digitalLending": false,
+    "principal": 0,
+    "statedRatePercent": 3.75,
+    "ratePeriod": "MONTHLY",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FIXED",
+    "tenureMonths": 0,
+    "statedEmi": 0,
+    "statedAprPresent": false,
+    "statedAprPercent": 0,
+    "kfsPresent": false,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 0,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 0,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Joining fee",
+        "category": "ANNUAL_FEE",
+        "amount": 1499,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_PAID",
+        "gstExtra": true,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Annual fee",
+        "category": "ANNUAL_FEE",
+        "amount": 1499,
+        "percentOfPrincipal": 0,
+        "timing": "ANNUAL",
+        "gstExtra": true,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Late payment charge (statement balance above Rs 10,000)",
+        "category": "LATE_PAYMENT",
+        "amount": 1300,
+        "percentOfPrincipal": 0,
+        "timing": "CONTINGENT",
+        "gstExtra": true,
+        "disclosedInKfs": false,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "trueAprPercent": 45,
+    "effectiveAnnualPercent": 55.55,
+    "extraCost": 1768.82
+  },
+  "expectedFindings": [
+    "CARD_REVOLVING_RATE"
+  ]
+}

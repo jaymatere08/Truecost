@@ -1,0 +1,59 @@
+{
+  "id": "03-griha-floating-home-loan",
+  "terms": {
+    "lenderName": "Griha Niwas Housing Finance Ltd",
+    "productType": "HOME_LOAN",
+    "digitalLending": false,
+    "principal": 4000000,
+    "statedRatePercent": 8.6,
+    "ratePeriod": "ANNUAL",
+    "interestMethod": "REDUCING_BALANCE",
+    "rateType": "FLOATING",
+    "tenureMonths": 240,
+    "statedEmi": 0,
+    "statedAprPresent": true,
+    "statedAprPercent": 8.71,
+    "kfsPresent": true,
+    "coolingOffPresent": false,
+    "coolingOffDays": 0,
+    "foreclosureChargePercent": 2,
+    "foreclosureGstExtra": false,
+    "foreclosureLockInMonths": 0,
+    "penaltyClause": "",
+    "penalInterestCapitalised": false,
+    "zeroCostEmiClaim": false,
+    "charges": [
+      {
+        "name": "Processing fee",
+        "category": "PROCESSING_FEE",
+        "amount": 0,
+        "percentOfPrincipal": 0.5,
+        "timing": "UPFRONT_DEDUCTED",
+        "gstExtra": true,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      },
+      {
+        "name": "Legal and technical valuation charges",
+        "category": "DOCUMENTATION",
+        "amount": 7500,
+        "percentOfPrincipal": 0,
+        "timing": "UPFRONT_PAID",
+        "gstExtra": false,
+        "disclosedInKfs": true,
+        "sourceQuote": ""
+      }
+    ]
+  },
+  "expected": {
+    "emi": 34966.51,
+    "netDisbursed": 3976400,
+    "totalPaid": 8399462.45,
+    "trueAprPercent": 8.71,
+    "effectiveAnnualPercent": 9.06,
+    "extraCost": 31100
+  },
+  "expectedFindings": [
+    "FORECLOSURE_ON_FLOATING"
+  ]
+}
